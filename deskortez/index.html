@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deskortez — Industrial design to space</title>
+  <meta name="description" content="Deskortez: a personal brand spanning industrial design, electronics, electrics, refrigeration, and space—based in Finland.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="logo" href="#">Deskortez</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" id="nav-toggle">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a href="#story">Story</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero has-photo-bg hero--photo-hero" aria-labelledby="hero-title">
+      <div class="hero__bg hero__bg--scrim" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="hero__eyebrow">Personal brand · Finland</p>
+        <h1 id="hero-title" class="hero__title">Deskortez</h1>
+        <p class="hero__lead">From industrial design through electronics, electrics, and refrigeration—toward work in space. A single thread: shaping systems people trust.</p>
+      </div>
+    </section>
+
+    <section id="story" class="section section--story has-photo-bg section--photo-story">
+      <div class="section__inner section__inner--about">
+        <h2 class="section__title">Story</h2>
+        <div class="about">
+          <figure class="about__portrait" id="about-portrait">
+            <img
+              id="about-portrait-img"
+              src="assets/portrait.png"
+              alt="Portrait"
+              width="640"
+              height="800"
+              loading="lazy"
+              decoding="async"
+              class="about__img"
+            >
+            <div id="about-portrait-missing" class="about__missing" hidden>
+              <p class="about__missing-title">Your photo file is not in the project yet</p>
+              <p class="about__missing-text">Do this:</p>
+              <ol class="about__missing-list">
+                <li>Open the folder <strong>deskortez</strong> on your computer.</li>
+                <li>Open the subfolder <strong>assets</strong>.</li>
+                <li>Copy your picture there and name it exactly <code>portrait.png</code> or <code>portrait.jpg</code>.</li>
+                <li>Refresh this page with a hard refresh: <kbd>Ctrl</kbd>+<kbd>F5</kbd> (Windows) or <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> (Mac).</li>
+              </ol>
+            </div>
+            <figcaption class="about__caption">Deskortez</figcaption>
+          </figure>
+          <div class="prose about__prose">
+            <p>I started in <strong>industrial design</strong>—form, material, and how objects behave in the hand and in the room. In Finland that discipline met rigor: clarity, climate, and an expectation that beauty and function stay inseparable.</p>
+            <p>Curiosity pulled me into <strong>electronics</strong>: sensors, boards, and the logic that makes things respond. That led to <strong>electrics</strong> at another scale—power, safety, distribution—where a drawing mistake is not an aesthetic problem but a systems problem.</p>
+            <p><strong>Refrigeration</strong> sat at the intersection of thermodynamics, hardware, and trust: keeping conditions stable when everything else fluctuates. Today I aim that same mindset at <strong>space</strong>—environments where failure is expensive and design language has to earn its place next to engineering truth.</p>
+            <p>Deskortez is the umbrella: one brand for a path that keeps widening, without forgetting where it began.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section section--timeline has-photo-bg section--photo-timeline">
+      <div class="section__inner">
+        <h2 class="section__title">Timeline</h2>
+        <p class="section__subtitle">Each chapter sits in a season—Finnish light and weather as a backdrop to the work.</p>
+        <ol class="timeline">
+          <li class="timeline__item timeline__item--winter">
+            <div class="timeline__season-photo" role="img" aria-label="Snow and winter forest in black and white"></div>
+            <div class="timeline__content">
+              <p class="timeline__season">Winter</p>
+              <span class="timeline__marker" aria-hidden="true"></span>
+              <div class="timeline__body">
+                <h3 class="timeline__heading">Industrial design</h3>
+                <p class="timeline__text">Foundation in form, CMF, and human-centered product language—shaped by practice in Finland.</p>
+              </div>
+            </div>
+          </li>
+          <li class="timeline__item timeline__item--spring">
+            <div class="timeline__season-photo" role="img" aria-label="Spring growth in black and white"></div>
+            <div class="timeline__content">
+              <p class="timeline__season">Spring</p>
+              <span class="timeline__marker" aria-hidden="true"></span>
+              <div class="timeline__body">
+                <h3 class="timeline__heading">Electronics</h3>
+                <p class="timeline__text">Prototyping, embedded thinking, and the bridge from sketch to signal.</p>
+              </div>
+            </div>
+          </li>
+          <li class="timeline__item timeline__item--summer">
+            <div class="timeline__season-photo" role="img" aria-label="Bright summer landscape in black and white"></div>
+            <div class="timeline__content">
+              <p class="timeline__season">Summer</p>
+              <span class="timeline__marker" aria-hidden="true"></span>
+              <div class="timeline__body">
+                <h3 class="timeline__heading">Electrics</h3>
+                <p class="timeline__text">Power, protection, and install reality—where drawings meet codes and copper.</p>
+              </div>
+            </div>
+          </li>
+          <li class="timeline__item timeline__item--autumn">
+            <div class="timeline__season-photo" role="img" aria-label="Autumn leaves in black and white"></div>
+            <div class="timeline__content">
+              <p class="timeline__season">Autumn</p>
+              <span class="timeline__marker" aria-hidden="true"></span>
+              <div class="timeline__body">
+                <h3 class="timeline__heading">Refrigeration</h3>
+                <p class="timeline__text">Thermal systems, reliability, and the quiet drama of keeping conditions right.</p>
+              </div>
+            </div>
+          </li>
+          <li class="timeline__item timeline__item--polar">
+            <div class="timeline__season-photo" role="img" aria-label="Polar night sky in black and white"></div>
+            <div class="timeline__content">
+              <p class="timeline__season">Polar night</p>
+              <span class="timeline__marker" aria-hidden="true"></span>
+              <div class="timeline__body">
+                <h3 class="timeline__heading">Space</h3>
+                <p class="timeline__text">The current horizon—habitats, hardware, and interfaces where design and mission constraints meet.</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects" class="section section--projects-head has-photo-bg section--photo-projects">
+      <div class="section__inner">
+        <h2 class="section__title">Projects I want to do</h2>
+        <p class="section__intro">A roadmap under Deskortez—not a catalog of finished work. Replace titles and lines with your own intent; add images under <code>assets/</code> when ready (see README).</p>
+        <nav class="project-zones-nav" aria-label="Jump to project areas">
+          <a href="#zone-design">Industrial design</a>
+          <a href="#zone-electronics">Electronics</a>
+          <a href="#zone-electrics">Electrics</a>
+          <a href="#zone-refrigeration">Refrigeration</a>
+          <a href="#zone-space">Space</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Industrial design zone: 3 projects -->
+    <section id="zone-design" class="project-zone project-zone--design" aria-labelledby="zone-design-title">
+      <figure class="project-zone__banner">
+        <img class="project-zone__banner-img" data-zone-banner="design" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&amp;fit=crop&amp;w=1400&amp;h=500&amp;q=80" alt="" width="1400" height="500" loading="lazy" decoding="async">
+        <figcaption class="visually-hidden">Thematic image for industrial design</figcaption>
+      </figure>
+      <div class="section__inner">
+        <h2 id="zone-design-title" class="project-zone__title">Industrial design</h2>
+        <ul class="project-list">
+          <li id="proj-wearable-tools" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Wearable tool concepts</h3>
+              <p class="project-card__summary">A tight family of body-worn instruments with shared geometry and honest ergonomics.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Explore modularity, quick-release interfaces, and a visual language that reads calm under stress.</p>
+              </details>
+            </div>
+          </li>
+          <li id="proj-compact-living" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Furniture system for compact living</h3>
+              <p class="project-card__summary">Stacking, hiding, and revealing—one kit for Nordic-scale apartments.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Flat-pack logic, tactile edges, and a palette that survives coffee, boots, and low winter light.</p>
+              </details>
+            </div>
+          </li>
+          <li id="proj-public-seating" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Public seating material study</h3>
+              <p class="project-card__summary">Temperature, friction, and maintenance as design inputs—not afterthoughts.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Document haptics for transit and civic spaces; pair samples with simple iconography for stakeholders.</p>
+              </details>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Electronics zone: 3 projects -->
+    <section id="zone-electronics" class="project-zone project-zone--electronics" aria-labelledby="zone-electronics-title">
+      <figure class="project-zone__banner">
+        <img class="project-zone__banner-img" data-zone-banner="electronics" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1400&amp;h=500&amp;q=80" alt="" width="1400" height="500" loading="lazy" decoding="async">
+        <figcaption class="visually-hidden">Thematic image for electronics</figcaption>
+      </figure>
+      <div class="section__inner">
+        <h2 id="zone-electronics-title" class="project-zone__title">Electronics</h2>
+        <ul class="project-list">
+          <li id="proj-sensor-node" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Field logging sensor node</h3>
+              <p class="project-card__summary">Ultra-low-power board and enclosure for long seasons outdoors.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Power budget first; then sealing, serviceability, and a UI you can read with gloves.</p>
+              </details>
+            </div>
+          </li>
+          <li id="proj-handheld-diagnostic" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Handheld diagnostic companion</h3>
+              <p class="project-card__summary">One device posture for bench, pocket, and awkward angles.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Screen legibility, cable strain relief, and a chassis that signals precision without fragility.</p>
+              </details>
+            </div>
+          </li>
+          <li id="proj-modular-devboard" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Modular rapid-prototype board</h3>
+              <p class="project-card__summary">Swap daughter cards without losing mechanical trust or ground discipline.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Define a stacking height budget and a silkscreen grammar everyone on the team uses.</p>
+              </details>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Electrics zone: 3 projects -->
+    <section id="zone-electrics" class="project-zone project-zone--electrics" aria-labelledby="zone-electrics-title">
+      <figure class="project-zone__banner">
+        <img class="project-zone__banner-img" data-zone-banner="electrics" src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&amp;fit=crop&amp;w=1400&amp;h=500&amp;q=80" alt="" width="1400" height="500" loading="lazy" decoding="async">
+        <figcaption class="visually-hidden">Thematic image for electrics</figcaption>
+      </figure>
+      <div class="section__inner">
+        <h2 id="zone-electrics-title" class="project-zone__title">Electrics</h2>
+        <ul class="project-list">
+          <li id="proj-distribution-panel" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Distribution panel design language</h3>
+              <p class="project-card__summary">Legibility for installers: hierarchy, color discipline, and touch-safe clarity.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Reduce cognitive load during commissioning; align graphic system with manufacturer constraints.</p>
+              </details>
+            </div>
+          </li>
+          <li id="proj-ev-sculpture" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Public EV charging sculpture</h3>
+              <p class="project-card__summary">Infrastructure that reads as civic furniture, not industrial leftover.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Ice, cable management, lighting for night safety, and a silhouette that survives snow plows.</p>
+              </details>
+            </div>
+          </li>
+          <li id="proj-lighting-choreo" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Architectural lighting choreography</h3>
+              <p class="project-card__summary">Programmable scenes with honest power paths and service access.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Coordinate driver placement, thermal paths, and a control UX non-specialists can own.</p>
+              </details>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Refrigeration zone: 3 projects -->
+    <section id="zone-refrigeration" class="project-zone project-zone--refrigeration" aria-labelledby="zone-refrigeration-title">
+      <figure class="project-zone__banner">
+        <img class="project-zone__banner-img" data-zone-banner="refrigeration" src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?auto=format&amp;fit=crop&amp;w=1400&amp;h=500&amp;q=80" alt="" width="1400" height="500" loading="lazy" decoding="async">
+        <figcaption class="visually-hidden">Thematic image for refrigeration</figcaption>
+      </figure>
+      <div class="section__inner">
+        <h2 id="zone-refrigeration-title" class="project-zone__title">Refrigeration</h2>
+        <ul class="project-list">
+          <li id="proj-studio-cooling" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Silent cascade for studio cooling</h3>
+              <p class="project-card__summary">Target whisper-quiet operation without hiding maintenance reality.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Acoustics, vibration isolation, and a front panel that tells the truth about filter life.</p>
+              </details>
+            </div>
+          </li>
+          <li id="proj-cold-chain-pod" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Mobile cold-chain pod</h3>
+              <p class="project-card__summary">A small, trackable thermal unit for last-mile sensitive goods.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Insulation strategy, door seals, and telemetry that operators actually open on Monday morning.</p>
+              </details>
+            </div>
+          </li>
+          <li id="proj-heat-recovery-display" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Heat recovery narrative display</h3>
+              <p class="project-card__summary">Make invisible energy flows legible for building users.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Simple diagrams, live numbers, and a calm aesthetic that fits lobbies—not control rooms only.</p>
+              </details>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Space zone: 4 projects (16 total) -->
+    <section id="zone-space" class="project-zone project-zone--space" aria-labelledby="zone-space-title">
+      <figure class="project-zone__banner">
+        <img class="project-zone__banner-img" data-zone-banner="space" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&amp;fit=crop&amp;w=1400&amp;h=500&amp;q=80" alt="" width="1400" height="500" loading="lazy" decoding="async">
+        <figcaption class="visually-hidden">Thematic image for space</figcaption>
+      </figure>
+      <div class="section__inner">
+        <h2 id="zone-space-title" class="project-zone__title">Space</h2>
+        <ul class="project-list">
+          <li id="proj-habitat-volume" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Habitat interior volume study</h3>
+              <p class="project-card__summary">Human scale in confined volumes: light, storage, and psychological breathing room.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Full-scale foam mockups and lighting scenarios; document affordances for long-duration routines.</p>
+              </details>
+            </div>
+          </li>
+          <li id="proj-microg-restraint" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Micro-g tool restraint concept</h3>
+              <p class="project-card__summary">One-handed stow and retrieve with zero ambiguity about “latched.”</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Test with blindfolded drills; prioritize haptic confirmation over color alone.</p>
+              </details>
+            </div>
+          </li>
+          <li id="proj-satellite-bracket" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Satellite bracket with honest fasteners</h3>
+              <p class="project-card__summary">Expose interfaces installers need without compromising stiffness stories.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Torque markings, captive hardware philosophy, and a finish that survives handling.</p>
+              </details>
+            </div>
+          </li>
+          <li id="proj-ground-console" class="project-card">
+            <div class="project-card__placeholder" aria-hidden="true">
+              <span class="project-card__monogram">DK</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Ground support console UX</h3>
+              <p class="project-card__summary">Dense telemetry, calm hierarchy, and modes that match launch-day stress.</p>
+              <details class="project-card__more">
+                <summary>Notes</summary>
+                <p>Role-based layouts, alarm philosophy, and hardware controls that pair with on-screen truth.</p>
+              </details>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--contact has-photo-bg section--photo-contact">
+      <div class="section__inner section__inner--narrow">
+        <h2 class="section__title">Contact</h2>
+        <p class="contact__text">Replace the placeholders below with your real links.</p>
+        <ul class="contact__list">
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><a href="https://www.linkedin.com/" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__brand">Deskortez</p>
+      <p class="site-footer__meta">Industrial design · Electronics · Electrics · Refrigeration · Space</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
